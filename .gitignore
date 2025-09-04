@@ -1,0 +1,166 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Machine Learning / Data Science
+# Dataset files (large files)
+*.csv
+*.json
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+*.mat
+*.tfrecord
+*.tfrecords
+
+# Model files
+*.model
+*.pb
+*.pth
+*.pt
+*.ckpt
+*.tflite
+*.onnx
+saved_model/
+checkpoints/
+logs/
+runs/
+outputs/
+
+# Specific to this project
+# Dataset directories (too large for git)
+mri_dataset/
+*.zip
+mri-based-brain-tumor-images.zip
+
+# Keep kaggle.json but ignore if it contains sensitive info
+# Uncomment the line below if you want to exclude kaggle.json
+# kaggle.json
+
+# Tensorboard logs
+logs/
+tb_logs/
+
+# Matplotlib/Seaborn cache
+.matplotlib/
+.seaborn-data/
+
+# Weights & Biases
+wandb/
+
+# MLflow
+mlruns/
+.mlflow/
+
+# DVC
+.dvc/
+.dvcignore
+
+# Large image files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.tif
+
+# Exclude specific image directories
+Brain MRI Images/
+Brain_tumor_images/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Log files
+*.log
+
+# Backup files
+*.bak
+*.backup
+
+# Archives
+*.tar
+*.gz
+*.rar
+*.7z
+
+# Virtual environments
+conda-meta/
